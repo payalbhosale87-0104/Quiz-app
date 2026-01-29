@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  /* background: linear-gradient(135deg, #61978d, #798ad2); */
+  background-color: lightgray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#quiz-container {
+  background:white;
+  border: 2px solid black;
+  width: 100%;
+  max-width: 70rem;
+  min-height: 50rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  padding: 5rem;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+  align-items: center
+  
+}
+
+h1 {
+  color: #333;
+  font-size: 3rem;
+  margin-bottom: 3rem;
+}
+
+h2 {
+    color: black;
+    font-size: 3rem;
+    margin-top: 6rem;
+}
+
+p, label {
+  font-size: 1.9rem;
+  color: #444;
+  margin-top: 4rem;
+  justify-content: space-between;
+}
+
+input[type="text"], input[type="submit"] {
+  margin-top: 1rem;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #888;
+  outline: none;
+  transition: all 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: white;
+  box-shadow: 0 0 8px rgba(106, 17, 203, 0.3);
+}
+
+input[type="submit"] {
+  background: gray;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background: #2575fc;
+}
+
+button {
+  background:  lightskyblue;
+  color: white;
+  padding: 30px 40px;
+  margin: 10px;
+  border-radius: 8px;
+  border: 2px solid black;
+  cursor: pointer;
+  margin-bottom: auto;
+  justify-content: space-between;
+  margin-top: 100px;
+  gap: 100px;
+  transition: transform 0.2s, background 0.3s;
+}
+
+/* button:hover {
+  background: #6a11cb;
+  transform: scale(1.05);
+} */
+
+.option-btn {
+  display: block;
+  width: 90%;
+  margin: 13px auto;
+  background: #f1f1f1;
+  color: #333;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  transition: background 0.3s, transform 0.2s;
+}
+
+/* .option-btn:hover {
+  background: #e0e0ff;
+  transform: scale(1.02);
+} */
+
+#timer-display {
+  font-weight: bold;
+  color: #ff3b3b;
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+#score-display {
+  font-size: 1rem;
+  color: #444;
+  margin-top: 10px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
